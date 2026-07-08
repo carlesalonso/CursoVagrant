@@ -4,6 +4,10 @@
 ![DevOps](https://img.shields.io/badge/DevOps-23170?style=for-the-badge&logo=devops&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
+Versión en castellano del curso, tienes disponible la versión en catalán en el siguiente enlace:
+
+[Curs bàsic de Vagrant](https://github.com/carlesalonso/CursVagrant)
+
 ## AA1 Introducción
 
 1. [Introducción a Vagrant](./AA1/README.md)
